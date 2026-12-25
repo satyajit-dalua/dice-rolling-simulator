@@ -25,9 +25,7 @@ A modern, GUI-based **two-player Ludo-style board game** built with Python and T
 | :--- | :--- |
 | `Dice_Rolling_simulator.py` | Main Python Tkinter application |
 | `click.wav` | Button click sound effect |
-| `Dice_synopsis.pdf` | Project synopsis |
-| `Project Report.docx` / `Project Report.pdf` | Full project report |
-| `Dice Rolling Simulator Presentation.pptx` | Project presentation slides |
+| `README.md` | Project overview and run instructions |
 
 ## Requirements
 

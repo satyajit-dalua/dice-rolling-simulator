@@ -19,3 +19,8 @@ desktop.ini
 # Editor settings
 .vscode/
 .idea/
+
+# Local college documents (kept out of GitHub)
+*.pdf
+*.docx
+*.pptx
